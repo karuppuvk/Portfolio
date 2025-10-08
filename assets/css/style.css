@@ -1,0 +1,78 @@
+/* Project Card Styling */
+.project-card {
+  background-color: #0f172a; /* Dark background */
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+.project-card p,
+.project-card ul,
+.project-card .fw-semibold {
+  color: white;
+}
+/* Badge Styling */
+.badge {
+  background: linear-gradient(90deg, #38bdf8, #3b82f6);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.75rem;
+  margin-right: 5px;
+}
+
+/* Project Image Styling */
+.project-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Custom Button Styling */
+.btn-custom {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+}
+
+.btn-custom:hover {
+  background-color: #1d4ed8;
+  color: white;
+}
+
+/* Load More Button Styling */
+.btn-outline-light {
+  border-color: #fff;
+  color: #fff;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #0f172a;
+}
+
+/* Typography and Utility */
+.text-white {
+  color: white;
+}
+
+.fw-bold {
+  font-weight: bold;
+}
+
+.fw-semibold {
+  font-weight: 600;
+}
+
+/* Optional Responsive Tweak */
+@media (max-width: 768px) {
+  .project-img {
+    margin-bottom: 10px;
+  }
+}
